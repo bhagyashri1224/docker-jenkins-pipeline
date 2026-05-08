@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE_NAME = 'bhagyashri1224/helloworldpython'
+        IMAGE_NAME = 'bhagyashribari/helloworldpython'
         IMAGE_TAG  = "${env.BUILD_NUMBER}"
     }
     stages {
